@@ -6,5 +6,5 @@
 */
 void my_putchar(char c)
 {
-    return (1);
+    write(1, &c, 1);
 }
